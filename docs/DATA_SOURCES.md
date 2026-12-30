@@ -1,6 +1,6 @@
 # Data sources
 
-TenderLens uses only real public data. The only synthetic records are the small ones written inside the test files. They are labelled and never loaded into the site.
+Proofline uses only real public data. The only synthetic records are the small ones written inside the test files. They are labelled and never loaded into the site.
 
 | | Assam | Himachal Pradesh | CPPP |
 |---|---|---|---|

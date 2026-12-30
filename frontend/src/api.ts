@@ -107,7 +107,7 @@ export async function get<T>(path: string): Promise<T> {
   try {
     r = await fetch(path)
   } catch {
-    throw new Error('The TenderLens server is not answering. Check that it is running, then try again.')
+    throw new Error('The Proofline server is not answering. Check that it is running, then try again.')
   }
   if (r.ok) return r.json()
   const detail = await r.json().then((x) => x.detail, () => null)
@@ -123,7 +123,7 @@ export async function send(method: 'POST' | 'PATCH' | 'DELETE', path: string, bo
   try {
     r = await fetch(path, { method, headers: { 'content-type': 'application/json' }, body: body === undefined ? undefined : JSON.stringify(body) })
   } catch {
-    throw new Error('The TenderLens server is not answering. Nothing was saved.')
+    throw new Error('The Proofline server is not answering. Nothing was saved.')
   }
   if (r.ok) return r.json()
   const detail = await r.json().then((x) => x.detail, () => null)

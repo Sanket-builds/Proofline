@@ -42,7 +42,7 @@ The eight steps come from the stored calculation. Alongside them, `verify` hashe
 
 ## Security and privacy
 - Every query uses bound parameters. All inputs have length or range limits.
-- Tender data is read-only. Only saved cases can be written, and there is no login. The server answers only to `127.0.0.1` and `localhost` (`TENDERLENS_HOSTS`), sends no cross-site permission and accepts only JSON, so other web pages can't read or change cases. Do not open it to a network.
+- Tender data is read-only. Only saved cases can be written, and there is no login. The server answers only to `127.0.0.1` and `localhost` (`PROOFLINE_HOSTS`), sends no cross-site permission and accepts only JSON, so other web pages can't read or change cases. Do not open it to a network.
 - RTI drafts leave blanks for the applicant's name and address. The app never asks for them.
 - Names judged to be individuals become "Contractor C-n" before they leave the API. Contact fields are withheld.
 - Judging firm or person is rule-based and can be wrong. Names inside titles and descriptions are not detected.

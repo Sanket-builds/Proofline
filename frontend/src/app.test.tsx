@@ -85,7 +85,7 @@ test('a page that cannot be shown still has a heading and its own title', async 
   vi.stubGlobal('fetch', async () => new Response(JSON.stringify({ detail: 'No firm with this ID' }), { status: 404 }))
   render(<QueryClientProvider client={new QueryClient({ defaultOptions: { queries: { retry: false } } })}><MemoryRouter initialEntries={['/suppliers/x']}><Routes><Route path="/suppliers/:id" element={<SupplierPage />} /></Routes></MemoryRouter></QueryClientProvider>)
   expect((await screen.findByRole('heading', { level: 1 })).textContent).toBe('Firm not shown')
-  expect(document.title).toBe('Firm not shown | TenderLens')
+  expect(document.title).toBe('Firm not shown | Proofline')
 })
 
 test('the network says who did what, and offers no link to an individual', async () => {

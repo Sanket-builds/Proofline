@@ -6,10 +6,10 @@ Read this first. It covers the 13 points of the Phase 0 assessment.
 GW-1 asks for a working pipeline on real Indian procurement data, not a chart page. It must repair the files and log each fix, link differently spelled buyers and suppliers, compute published and formula-visible risk indicators, compare prices, and explain each tender in plain language. The must-show demo is a walkthrough on real tender snapshots that shows the source record and the exact formula, threshold and fields behind each flag. Opaque scores and "clean" verdicts are banned.
 
 ## 2. Our submitted solution
-TenderLens is an evidence layer. Its promise is "flags that know when they can't be trusted": three states, field-level lineage, a public data-quality ledger, and a replay that recalculates from the raw record. F1 to F7 are our own numbering. The problem statement does not define them.
+Proofline is an evidence layer. Its promise is "flags that know when they can't be trusted": three states, field-level lineage, a public data-quality ledger, and a replay that recalculates from the raw record. F1 to F7 are our own numbering. The problem statement does not define them.
 
 ## 3–5. Existing work, what we reuse, what we build
-See [REPOSITORY_ANALYSIS.md](REPOSITORY_ANALYSIS.md). In short, we took ideas and copied no code from the listed repositories. Two pieces came from the team's own earlier prototype in `D:\Incursion\tenderlens`: the firm/person name rules (`pipeline/names.py`) and the downloaded data files.
+See [REPOSITORY_ANALYSIS.md](REPOSITORY_ANALYSIS.md). In short, we took ideas and copied no code from the listed repositories. Two pieces came from the team's own earlier prototype: the firm/person name rules (`pipeline/names.py`) and the downloaded data files.
 
 ## 6. Data and its limits
 See [DATA_SOURCES.md](DATA_SOURCES.md). The limits that shape the product:

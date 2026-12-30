@@ -1,4 +1,4 @@
-"""TenderLens API. The tender data is read-only; only saved cases can be written. Also serves the built website."""
+"""Proofline API. The tender data is read-only; only saved cases can be written. Also serves the built website."""
 import json
 import os
 import re
@@ -22,10 +22,10 @@ from .store import RUN, like, one, rows
 
 NOT_PROOF = "Risk indicators are not proof of corruption."
 NO_FLAGS = "No defined risk indicators triggered"
-app = FastAPI(title="TenderLens API", version="1.5.1", description="Evidence-first explorer for Indian public tenders. " + NOT_PROOF)
+app = FastAPI(title="Proofline API", version="1.5.1", description="Evidence-first explorer for Indian public tenders. " + NOT_PROOF)
 
 # Cases can be changed without a login, so only this computer may ask. This stops a hostile web page from pointing its own name at us.
-HOSTS = [h.strip() for h in os.environ.get("TENDERLENS_HOSTS", "127.0.0.1,localhost").split(",") if h.strip()]
+HOSTS = [h.strip() for h in os.environ.get("PROOFLINE_HOSTS", "127.0.0.1,localhost").split(",") if h.strip()]
 app.add_middleware(TrustedHostMiddleware, allowed_hosts=HOSTS)
 
 

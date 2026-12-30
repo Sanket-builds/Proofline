@@ -8,7 +8,7 @@ COPY frontend/ ./
 RUN npm run build
 
 FROM python:3.14-slim
-ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 TENDERLENS_CASES=/cases/cases.sqlite
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PROOFLINE_CASES=/cases/cases.sqlite
 WORKDIR /app
 COPY requirements-app.txt ./
 RUN pip install --no-cache-dir --disable-pip-version-check -r requirements-app.txt \

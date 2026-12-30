@@ -8,7 +8,7 @@ import yaml
 
 from engine.indicators import win_sql
 
-DATA = Path(os.environ.get("TENDERLENS_DATA", Path(__file__).parents[2] / "data" / "processed"))
+DATA = Path(os.environ.get("PROOFLINE_DATA", Path(__file__).parents[2] / "data" / "processed"))
 TABLES = ("tender", "bid", "award", "ledger", "raw_record", "indicator", "peer", "cppp", "name", "link", "buyer", "ocp131", "reissue")
 DERIVED = ('project_family','family_membership','evaluation_comparison','reissue_timing')
 

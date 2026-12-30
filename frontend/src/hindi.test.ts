@@ -5,7 +5,7 @@ import { pages, textsOf } from './texts'
 Object.assign(globalThis, { document: { documentElement: {} } }) // lang.ts sets the language of the page
 const { lookUp } = await import('./lang')
 
-const STAYS = ['TenderLens', '{0}, SHA-256 {1}', // a name and a fingerprint
+const STAYS = ['Proofline', '{0}, SHA-256 {1}', // a name and a fingerprint
   // These are never shown alone. They end up in a longer sentence, which hi.json has.
   '{0} won {1} from {2}, {3}{4}', '{0} in the source’s bid list, on the date sent in.', 'firm', 'is', 's are', 'to {0}', 'all {0}', 'these', 'these names', 'this name', '(conflict)']
 /** What a gap can hold, so that "{0} tender{1}" is tried as "7 tenders". */

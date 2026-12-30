@@ -26,7 +26,7 @@ Links to outside websites, such as the source datasets and the RTI rules, do not
 | "Docker is not running" | Open Docker Desktop and wait. The first start after a restart can take a minute or two |
 | "The demo did not start" | Another copy may be using port 8766. Close it, or restart the laptop |
 | The page does not open | Go to <http://127.0.0.1:8766>, not `https` |
-| Docker will not start at all | Use the plan B laptop: the one TenderLens was built on runs it without Docker. See the [README](../README.md) |
+| Docker will not start at all | Use the plan B laptop: the one Proofline was built on runs it without Docker. See the [README](../README.md) |
 
 ## Commands
 Run these in the `demo-package` folder.

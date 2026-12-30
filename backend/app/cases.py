@@ -21,7 +21,7 @@ from .brief import brief, compare, rti_drafts
 from .replay import stored
 from .store import one, rows
 
-FILE = Path(os.environ.get("TENDERLENS_CASES", Path(__file__).parents[2] / "data" / "cases.sqlite"))
+FILE = Path(os.environ.get("PROOFLINE_CASES", Path(__file__).parents[2] / "data" / "cases.sqlite"))
 STATUSES = ("TO_REVIEW", "REVIEWING", "WAITING", "CLOSED")
 SCHEMA = """
 create table if not exists cases (id integer primary key autoincrement, title text not null, status text not null default 'TO_REVIEW', note text not null default '',

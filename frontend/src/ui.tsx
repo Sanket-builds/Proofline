@@ -22,7 +22,7 @@ export function FixTag({ status }: { status: string }) {
 export function useTitle(title: string | undefined) {
   useEffect(() => {
     if (!title) return
-    document.title = `${tr(title)} | TenderLens`
+    document.title = `${tr(title)} | Proofline`
     window.dispatchEvent(new Event('titlechange'))
   }, [title])
 }

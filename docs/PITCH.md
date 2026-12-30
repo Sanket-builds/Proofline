@@ -12,7 +12,7 @@ Speakers are A (purpose), B (demo) and C (method). One person can do all three.
 | Time | Speaker | On screen | Say |
 |---|---|---|---|
 | 0:00 | A | Tab 1, top of the page | "In August 2022, Assam's roads department asked for bids to repair three damaged roads in Guwahati. Three crore rupees of work. By the dates on the portal, bidders had four clear days. The state's rule asks for twenty-one." |
-| 0:20 | A | Same | "Is that corruption? We don't know. And a tool that says it knows is not one you should trust. TenderLens shows what a public record can prove, and where it stops." |
+| 0:20 | A | Same | "Is that corruption? We don't know. And a tool that says it knows is not one you should trust. Proofline shows what a public record can prove, and where it stops." |
 | 0:35 | B | Press **Replay evidence** on "Under 21 clear days to bid" | "This is the difference. Any result can be replayed from the original record." |
 | 0:45 | B | Step 3, Cleaning and repairs | "Look at the published date in the source: year 2022, month seventeen. There is no month seventeen, so this file writes the day before the month. We fix it, and we write down that we fixed it." |
 | 1:00 | B | Step 6, Calculation. Then open the green bar | "Here is the sum. And this bar means it was just worked out again from the source, and it matches." |
@@ -20,8 +20,8 @@ Speakers are A (purpose), B (demo) and C (method). One person can do all three.
 | 1:40 | B | Tab 2, "Single bid" | "Here the flag is right: one bid. But look at the title. The lifts are made by KONE, and the one bid came from KONE. A risk score would have hidden that. Evidence shows it." |
 | 2:00 | C | Overview | "We did this for 47,460 real tenders from Assam and Himachal Pradesh. Six open checks. Three possible answers. No overall score, and we never call a tender clean." |
 | 2:20 | C | Data Quality | "Every repair is public. In 5,592 tenders the state's own file gives two different bidder counts." |
-| 2:35 | A | Tab 3, the draft | "And when something needs asking, TenderLens drafts the RTI request. It asks for records and makes no accusation." |
-| 2:45 | A | Stay | "It can't yet compare unit prices, because no source gives quantities. That is our next step. TenderLens doesn't tell you who is corrupt. It tells you what to ask, and shows you why. Thank you." |
+| 2:35 | A | Tab 3, the draft | "And when something needs asking, Proofline drafts the RTI request. It asks for records and makes no accusation." |
+| 2:45 | A | Stay | "It can't yet compare unit prices, because no source gives quantities. That is our next step. Proofline doesn't tell you who is corrupt. It tells you what to ask, and shows you why. Thank you." |
 
 The words take a little over two minutes at a normal pace, which leaves time for the clicks. **Time it aloud, because that is only a word count.**
 
@@ -33,7 +33,7 @@ The words take a little over two minutes at a normal pace, which leaves time for
 ## One-minute version
 > "By portal dates, bidders for this road repair in Guwahati had four clear days. The state's rule asks for twenty-one. Is that corruption? We don't know, and a tool that says it knows is not one you should trust.
 >
-> TenderLens repairs messy public tender records, runs six open checks on 47,460 of them, and lets you replay any result from the original record. When the sources disagree, it refuses to guess. On this same tender, one field says five bidders and the bid list has one. So it says: can't compute.
+> Proofline repairs messy public tender records, runs six open checks on 47,460 of them, and lets you replay any result from the original record. When the sources disagree, it refuses to guess. On this same tender, one field says five bidders and the bid list has one. So it says: can't compute.
 >
 > It gives no score and accuses no one. It tells you what to ask, shows you why, and drafts the RTI request."
 

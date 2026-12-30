@@ -4,7 +4,7 @@ Each repository was cloned to `D:\Incursion\reference_repos` and read at the com
 
 | Repository (commit) | Licence | Data | Verdict |
 |---|---|---|---|
-| aditya110306/TenderLens (217c321) | None, so no reuse | Synthetic | Ideas only |
+| aditya110306/procurement-explorer (217c321) | None, so no reuse | Synthetic | Ideas only |
 | abcde-stack/tender-watch (9567d3b) | MIT | Real CPPP mirror, not in the repo | Best reference for the pipeline |
 | adwaith5902/gem-procurement-anomaly-detection (3132c5b) | MIT | Claims 454,568 GeM contracts, not in the repo | Method reference for prices |
 | victorisaacchinta-eng/procurement-pilot-sih and its Devpost page (cb75bc0) | MIT | Simulated registries, labelled as such | Audit-log idea |
@@ -13,7 +13,7 @@ Each repository was cloned to `D:\Incursion\reference_repos` and read at the com
 | open-contracting/cardinal-rs (4dcfe44) | MIT | None, it is a tool | Definitions we follow |
 
 ## What each one really does
-**aditya110306/TenderLens.** Node, Express and React. About 300 seeded tenders with the anomaly flags already set in the seed. It has a weighted 0 to 100 risk score, random case status and assignees, and a scripted "AI assistant". The case-board layout is a useful idea for Phase 3.
+**The aditya110306 procurement explorer.** Node, Express and React. About 300 seeded tenders with the anomaly flags already set in the seed. It has a weighted 0 to 100 risk score, random case status and assignees, and a scripted "AI assistant". The case-board layout is a useful idea for Phase 3.
 
 **tender-watch.** DuckDB to Parquet to Streamlit, with staged SQL, value-quality tiers and a provenance note. The source licence is marked "to confirm". Its name cleaning removes words like "constructions" and "india", which risks merging different firms. It has a weighted risk score, which we avoid.
 

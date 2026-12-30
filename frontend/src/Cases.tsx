@@ -113,11 +113,11 @@ export function CaseBrief() {
   return (
     <div className="mx-auto max-w-4xl space-y-6 bg-white p-4 sm:p-8 print:max-w-none print:p-0">
       <div className="noprint flex flex-wrap items-center justify-between gap-3"><Link to={`/cases/${b.id}`} className="hit gap-1"><ChevronLeft size={16} aria-hidden />Back to the case</Link><button className="btn btn-main" onClick={() => window.print()}><Printer size={16} aria-hidden />Print or save as PDF</button></div>
-      <header><h1>{b.title}</h1><p className="mt-1 text-soft">TenderLens case brief. {CASE_STATUS[b.status]}. {some(b.tenders.length, 'tender')}. Data processed on {day(b.processed_at)}.</p><p className="mt-3 font-semibold">{b.notice}</p></header>
-      {b.note && <section><h2>Note by the case author</h2><p className="text-sm text-soft">Written by a person and not checked by TenderLens.</p><p className="mt-1 whitespace-pre-wrap">{b.note}</p></section>}
+      <header><h1>{b.title}</h1><p className="mt-1 text-soft">Proofline case brief. {CASE_STATUS[b.status]}. {some(b.tenders.length, 'tender')}. Data processed on {day(b.processed_at)}.</p><p className="mt-3 font-semibold">{b.notice}</p></header>
+      {b.note && <section><h2>Note by the case author</h2><p className="text-sm text-soft">Written by a person and not checked by Proofline.</p><p className="mt-1 whitespace-pre-wrap">{b.note}</p></section>}
       {b.tenders.map((t) => <article key={t.ocid} className="space-y-4 border-t-2 border-ink pt-4"><h2>{t.title}</h2>
         {PARTS.map(([k, name]) => <section key={k}><h3>{name}</h3>{t[k].length ? <ul className="mt-1 list-disc space-y-1.5 pl-5">{t[k].map((l, i) => <Line key={i} l={l} ocid={t.ocid} />)}</ul> : <p className="text-soft">None.</p>}</section>)}
-        {t.notes.length > 0 && <section><h3>Notes by the case author</h3><p className="text-sm text-soft">Written by a person and not checked by TenderLens.</p><ul className="mt-1 list-disc space-y-1.5 pl-5">{t.notes.map((n, i) => <li key={i} className="whitespace-pre-wrap">{n.about}: {n.text}</li>)}</ul></section>}
+        {t.notes.length > 0 && <section><h3>Notes by the case author</h3><p className="text-sm text-soft">Written by a person and not checked by Proofline.</p><ul className="mt-1 list-disc space-y-1.5 pl-5">{t.notes.map((n, i) => <li key={i} className="whitespace-pre-wrap">{n.about}: {n.text}</li>)}</ul></section>}
       </article>)}
       <InvestigationWorkspace caseId={b.id} mode="brief" />
       {b.tenders.length === 0 && <p>This case has no tenders in the current data, so there is nothing to report.</p>}

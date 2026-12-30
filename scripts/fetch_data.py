@@ -9,7 +9,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).parent.parent
-RAW = Path(os.environ.get("TENDERLENS_RAW", ROOT / "data" / "raw"))
+RAW = Path(os.environ.get("PROOFLINE_RAW", ROOT / "data" / "raw"))
 
 
 def digest(path):

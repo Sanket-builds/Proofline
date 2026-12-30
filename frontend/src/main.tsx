@@ -33,7 +33,7 @@ function Shell() {
   const [said, setSaid] = useState('')
   const first = useRef(true)
   useEffect(() => {
-    const say = () => { if (!first.current) setSaid(document.title.replace(' | TenderLens', '')) }
+    const say = () => { if (!first.current) setSaid(document.title.replace(' | Proofline', '')) }
     window.addEventListener('titlechange', say)
     return () => window.removeEventListener('titlechange', say)
   }, [])
@@ -48,7 +48,7 @@ function Shell() {
     <div className="flex min-h-dvh flex-col" onPointerDownCapture={(e) => { document.documentElement.style.setProperty('--x', `${e.clientX}px`); document.documentElement.style.setProperty('--y', `${e.clientY}px`) }}>
       <a href="#main" className="btn absolute left-2 top-2 z-40 -translate-y-20 focus:translate-y-0">Skip to content</a>
       <nav aria-label="Main" className="z-30 flex border-b border-line bg-white items-center gap-x-1 max-lg:flex-wrap lg:sticky lg:top-0 lg:h-16 lg:px-4">
-        <Link to="/" className="flex items-center gap-2 px-3 py-3 font-head text-2xl font-bold !no-underline"><svg viewBox="0 0 28 28" width="26" height="26" aria-hidden className="mark"><circle cx="12" cy="12" r="10" fill="none" stroke="#12303f" strokeWidth="3" /><path d="M19.5 19.5 L26 26" stroke="#f0a72e" strokeWidth="4" strokeLinecap="round" /><circle cx="12" cy="12" r="3.5" fill="#e2563c" /></svg>TenderLens</Link>
+        <Link to="/" className="flex items-center gap-2 px-3 py-3 font-head text-2xl font-bold !no-underline"><svg viewBox="0 0 28 28" width="26" height="26" aria-hidden className="mark"><circle cx="12" cy="12" r="10" fill="none" stroke="#12303f" strokeWidth="3" /><path d="M19.5 19.5 L26 26" stroke="#f0a72e" strokeWidth="4" strokeLinecap="round" /><circle cx="12" cy="12" r="3.5" fill="#e2563c" /></svg>Proofline</Link>
         <ul className="flex min-w-0 flex-1 overflow-x-auto max-lg:order-last max-lg:basis-full max-lg:px-2 max-lg:pb-2 lg:justify-end">
           {NAV.map(([to, name]) => (
             <li key={to}><NavLink to={to} end={to === '/'} className={({ isActive }) => `flex min-h-10 items-center whitespace-nowrap rounded-full px-3 text-sm !no-underline ${isActive ? '!text-white bg-blue font-semibold' : '!text-ink hover:bg-wash'}`}>{name}</NavLink></li>

@@ -132,8 +132,8 @@ def make():
     guide.column_dimensions["A"].width = 4
     guide.column_dimensions["B"].width = 105
     n = sum(map(len, sheets.values()))
-    text = [("TenderLens: please check our Hindi", 18), ("", 11),
-            ("TenderLens helps citizens look at government tenders and ask for records under the RTI Act. An AI wrote this Hindi, and no person has read it yet. Your corrections go straight into the app.", 11), ("", 11),
+    text = [("Proofline: please check our Hindi", 18), ("", 11),
+            ("Proofline helps citizens look at government tenders and ask for records under the RTI Act. An AI wrote this Hindi, and no person has read it yet. Your corrections go straight into the app.", 11), ("", 11),
             ("What to do", 14),
             (f"1.  Go through the sheets from left to right. There are {n:,} lines, sorted by importance. If your time is short, do “Key words”, “1 RTI letter” and “2 Checks”.", 11),
             ("2.  If a line is good, leave it alone.", 11),

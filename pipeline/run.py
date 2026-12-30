@@ -30,8 +30,8 @@ from .link import VERSION as LINK_VERSION
 from .names import is_firm, norm
 
 ROOT = Path(__file__).parent.parent
-RAW = Path(os.environ.get("TENDERLENS_RAW", ROOT / "data" / "raw"))
-OUT = Path(os.environ.get("TENDERLENS_DATA", ROOT / "data" / "processed"))
+RAW = Path(os.environ.get("PROOFLINE_RAW", ROOT / "data" / "raw"))
+OUT = Path(os.environ.get("PROOFLINE_DATA", ROOT / "data" / "processed"))
 SOURCES = yaml.safe_load((ROOT / "config" / "sources.yaml").read_text(encoding="utf-8"))
 
 S, F, I, T, B = pa.string(), pa.float64(), pa.int64(), pa.timestamp("us"), pa.bool_()

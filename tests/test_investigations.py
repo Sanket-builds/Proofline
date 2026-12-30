@@ -129,7 +129,7 @@ def test_every_line_of_a_brief_names_its_source():
 
 
 def test_rti_drafts_ask_for_records_and_make_no_claims():
-    claims = re.compile(r"\b(why|when|whether|how many|flag|suspicio|irregular|corrupt|fraud|violat|breach|risk|indicator|TenderLens)", re.I)
+    claims = re.compile(r"\b(why|when|whether|how many|flag|suspicio|irregular|corrupt|fraud|violat|breach|risk|indicator|Proofline)", re.I)
     config = [r for v in brief.RTI["requests"].values() for r in v["records"]] + brief.RTI["always"]
     assert not [r for r in config if claims.search(r) or "?" in r]
     for o in sample():

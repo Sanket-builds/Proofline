@@ -1,7 +1,7 @@
-name: tenderlens
+name: proofline
 services:
   app:
-    image: tenderlens-demo:latest
+    image: proofline-demo:latest
     build: .
     # Reachable from this computer only. Saved cases have no login, so keep it that way.
     ports: ["127.0.0.1:8766:8766"]
